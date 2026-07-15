@@ -2,3 +2,4 @@ venv/
 *.pyc
 .env
 data/raw/
+.env
