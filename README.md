@@ -1,4 +1,4 @@
-# Spotify Music Trends Analysis — AWS Data Pipeline
+# Spotify Music Trends Analysis — AWS Data Pipeline.
 
 ## Project Overview
 End-to-end data engineering pipeline analyzing 1.2M+ Spotify tracks to uncover music consumption trends across decades using AWS cloud services.
@@ -19,6 +19,7 @@ Kaggle Dataset → S3 (Raw) → PySpark ETL (Local/EMR) → S3 (Processed) → R
 | Visualization | AWS QuickSight |
 | Orchestration | Apache Airflow |
 | Language | Python 3.12, SQL |
+
 
 ## Dataset
 - **Source:** Kaggle — Spotify 1.2M+ Songs
